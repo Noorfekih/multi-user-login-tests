@@ -1,0 +1,6 @@
+*.exe
+*.csv
+*.xlsx
+*.properties
+/target/
+/resources/
