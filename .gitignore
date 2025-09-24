@@ -3,4 +3,4 @@
 *.xlsx
 *.properties
 /target/
-/resources/
+/configs/
